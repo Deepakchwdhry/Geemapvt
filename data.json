@@ -1,0 +1,372 @@
+{
+  "students": [
+    {
+      "id": "aarav-sharma",
+      "student_name": "Aarav Sharma",
+      "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80&fit=crop&auto=format",
+      "grade_class": "Grade 8 | Section A",
+      "school_name": "Sunrise International School",
+      "city_country": "New Delhi, India",
+      "participation_category": "Mathematics & Science",
+      "certificate_type": "Gold",
+      "issue_date": "2026-03-15",
+      "theme_colors": {
+        "primary": "#4F46E5",
+        "secondary": "#10B981",
+        "accent": "#F59E0B"
+      },
+      "intro": "I am passionate about mathematics, coding, public speaking, and scientific innovation. Through GEMMA Clubs, I continuously develop my skills and participate in national and international competitions.",
+      "career_goal": "Aerospace Engineer",
+      "career_description": "My dream is to design sustainable spacecraft and contribute to space exploration missions that will expand human presence in the solar system.",
+      "career_icon": "fa-rocket",
+      "statistics": {
+        "overall_percentage": 92,
+        "awards_count": 5,
+        "clubs_count": 4,
+        "projects_count": 3
+      },
+      "about": {
+        "full_name": "Aarav Sharma",
+        "dob": "14th August, 2010",
+        "grade": "8",
+        "section": "A",
+        "school": "Sunrise International School",
+        "city_country": "New Delhi, India",
+        "hobbies": [
+          { "label": "Mathematics", "icon": "fa-calculator" },
+          { "label": "Coding", "icon": "fa-code" },
+          { "label": "Robotics", "icon": "fa-robot" },
+          { "label": "Public Speaking", "icon": "fa-microphone" },
+          { "label": "Chess", "icon": "fa-chess" }
+        ]
+      },
+      "academics": {
+        "subjects": [
+          { "name": "Mathematics", "grade": "A+", "badge_class": "grade-a-plus" },
+          { "name": "Science", "grade": "A", "badge_class": "grade-a" },
+          { "name": "English", "grade": "A", "badge_class": "grade-a" },
+          { "name": "Computer Science", "grade": "A+", "badge_class": "grade-a-plus" },
+          { "name": "Social Studies", "grade": "B+", "badge_class": "grade-b-plus" }
+        ],
+        "overall_percentage": 92
+      },
+      "skills": {
+        "academic": [
+          { "name": "Mental Math", "level": 95 },
+          { "name": "Logical Reasoning", "level": 90 },
+          { "name": "Problem Solving", "level": 88 }
+        ],
+        "technical": [
+          { "name": "Scratch Programming", "level": 92 },
+          { "name": "HTML & CSS", "level": 85 },
+          { "name": "Canva / Design", "level": 80 },
+          { "name": "PowerPoint", "level": 78 }
+        ],
+        "soft": ["Leadership", "Teamwork", "Public Speaking", "Creativity", "Time Management"]
+      },
+      "clubs": [
+        {
+          "name": "Abacus Club",
+          "icon": "fa-calculator",
+          "duration": "2 Years",
+          "points": ["2 years active participation", "State-level finalist", "Achieved Level 5 certification"]
+        },
+        {
+          "name": "Coding Club",
+          "icon": "fa-code",
+          "duration": "1.5 Years",
+          "points": ["Built 5 Scratch projects", "Participated in inter-school coding challenges", "Mentored junior students"]
+        },
+        {
+          "name": "Public Speaking Club",
+          "icon": "fa-microphone",
+          "duration": "1 Year",
+          "points": ["Debate team captain", "Hosted annual day events", "Won inter-school debate"]
+        },
+        {
+          "name": "Science Club",
+          "icon": "fa-flask",
+          "duration": "2 Years",
+          "points": ["Science fair winner", "Led environmental awareness drive", "Built 2 working models"]
+        }
+      ],
+      "achievements": [
+        { "competition": "International Abacus Olympiad", "result": "Gold Medal", "medal": "gold", "icon": "fa-medal", "year": "2026" },
+        { "competition": "International Essay Writing Competition", "result": "Silver Medal", "medal": "silver", "icon": "fa-medal", "year": "2025" },
+        { "competition": "International Student Speaker Competition", "result": "Bronze Medal", "medal": "bronze", "icon": "fa-medal", "year": "2025" },
+        { "competition": "Young Scientist Award", "result": "Top 20 Finalist", "medal": "special", "icon": "fa-award", "year": "2024" },
+        { "competition": "International Painting Olympics", "result": "Participation Certificate", "medal": "participation", "icon": "fa-certificate", "year": "2024" }
+      ],
+      "projects": [
+        {
+          "title": "Smart Irrigation System",
+          "category": "Science Project",
+          "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80&fit=crop&auto=format",
+          "features": ["Uses soil moisture sensors", "Automated water pump control", "Won School Innovation Award"],
+          "description": "An automated irrigation system that uses soil moisture sensors to control water pumps, reducing water wastage by 40%."
+        },
+        {
+          "title": "Temple Adventure (Scratch)",
+          "category": "Game Development",
+          "image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&q=80&fit=crop&auto=format",
+          "features": ["Designed entirely in Scratch", "Includes 5 custom levels", "Complex scoring & life system"],
+          "description": "A fully playable adventure game built in Scratch, featuring 5 levels, enemies, collectibles, and a high-score system."
+        },
+        {
+          "title": "Climate Awareness Website",
+          "category": "Web Development",
+          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=80&fit=crop&auto=format",
+          "features": ["Built using HTML & CSS", "Interactive educational content", "Responsive design"],
+          "description": "An educational website to raise awareness about climate change, with interactive infographics and resource links."
+        }
+      ],
+      "certificates": [
+        { "title": "Abacus Gold Medal", "image": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=500&q=80&fit=crop&auto=format", "desc": "International Abacus Olympiad 2026" },
+        { "title": "Coding Competition", "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&q=80&fit=crop&auto=format", "desc": "Inter-School Coding Challenge 2025" },
+        { "title": "Science Fair Award", "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=500&q=80&fit=crop&auto=format", "desc": "School Science Fair Winner 2025" },
+        { "title": "Public Speaking Certificate", "image": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=500&q=80&fit=crop&auto=format", "desc": "National Debate Championship 2024" }
+      ],
+      "blog": [
+        {
+          "date": "12 May 2026",
+          "title": "How Abacus Improved My Mental Math Skills",
+          "excerpt": "Discovering the abacus was a turning point. It transformed numbers from abstract concepts into tangible beads I could manipulate in my mind, unlocking a new level of mathematical intuition..."
+        },
+        {
+          "date": "28 Apr 2026",
+          "title": "My Experience at the Intl. Student Speaker Competition",
+          "excerpt": "Standing in front of a global audience was daunting, but the preparation through GEMMA clubs gave me the confidence to share my ideas clearly and passionately..."
+        },
+        {
+          "date": "10 Apr 2026",
+          "title": "Why Coding is Important for Future Careers",
+          "excerpt": "Coding isn't just about making games; it's about problem-solving. Learning logic at an early age prepares us for a technology-driven future that demands analytical thinkers..."
+        }
+      ],
+      "testimonials": [
+        {
+          "name": "Mr. Roberts",
+          "role": "Science Teacher",
+          "text": "Aarav consistently demonstrates curiosity, discipline, and leadership in every activity. He is a pleasure to have in class and a role model for his peers."
+        },
+        {
+          "name": "Mrs. Sharma",
+          "role": "Parent",
+          "text": "The GEMMA Clubs have significantly improved his confidence and problem-solving abilities. We are very proud of his achievements and personal growth."
+        },
+        {
+          "name": "Ms. Priya Kapoor",
+          "role": "GEMMA Club Coordinator",
+          "text": "Aarav is among the top performers in our club network. His dedication and eagerness to learn new skills sets him apart from his peers."
+        }
+      ],
+      "contact": {
+        "email": "aarav.sharma@example.com",
+        "address": "New Delhi, India",
+        "linkedin": "#",
+        "github": "#",
+        "twitter": "#",
+        "resume_url": "#"
+      },
+      "parent_details": {
+        "name": "Mr. Rajesh Sharma",
+        "phone": "+91 98765 43210",
+        "email": "rajesh.sharma@example.com",
+        "relation": "Father"
+      },
+      "principal_contact": {
+        "name": "Dr. Sunita Mehra",
+        "designation": "Principal",
+        "school": "Sunrise International School",
+        "phone": "+91 11 2345 6789",
+        "email": "principal@sunriseinternational.edu"
+      },
+      "verification_docs": {
+        "letter": "submitted",
+        "pay_receipt": "submitted",
+        "school_id": "submitted"
+      }
+    },
+    {
+      "id": "priya-nair",
+      "student_name": "Priya Nair",
+      "photo": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=800&q=80&fit=crop&auto=format",
+      "grade_class": "Grade 10 | Section B",
+      "school_name": "Delhi Public School",
+      "city_country": "Mumbai, India",
+      "participation_category": "Arts & Literature",
+      "certificate_type": "Silver",
+      "issue_date": "2026-04-20",
+      "theme_colors": {
+        "primary": "#DB2777",
+        "secondary": "#0EA5E9",
+        "accent": "#F97316"
+      },
+      "intro": "I am a creative thinker with a passion for literature, visual arts, and environmental science. Through GEMMA Clubs, I explore my artistic talents while developing leadership and research skills.",
+      "career_goal": "Environmental Scientist & Author",
+      "career_description": "I aspire to combine my love for nature and storytelling to advocate for environmental conservation through scientific research and compelling writing.",
+      "career_icon": "fa-leaf",
+      "statistics": {
+        "overall_percentage": 89,
+        "awards_count": 4,
+        "clubs_count": 3,
+        "projects_count": 3
+      },
+      "about": {
+        "full_name": "Priya Nair",
+        "dob": "22nd March, 2012",
+        "grade": "10",
+        "section": "B",
+        "school": "Delhi Public School",
+        "city_country": "Mumbai, India",
+        "hobbies": [
+          { "label": "Painting", "icon": "fa-palette" },
+          { "label": "Creative Writing", "icon": "fa-pen-nib" },
+          { "label": "Nature Photography", "icon": "fa-camera" },
+          { "label": "Classical Dance", "icon": "fa-music" },
+          { "label": "Gardening", "icon": "fa-seedling" }
+        ]
+      },
+      "academics": {
+        "subjects": [
+          { "name": "English", "grade": "A+", "badge_class": "grade-a-plus" },
+          { "name": "Environmental Science", "grade": "A+", "badge_class": "grade-a-plus" },
+          { "name": "Mathematics", "grade": "A", "badge_class": "grade-a" },
+          { "name": "History", "grade": "A", "badge_class": "grade-a" },
+          { "name": "Computer Science", "grade": "B+", "badge_class": "grade-b-plus" }
+        ],
+        "overall_percentage": 89
+      },
+      "skills": {
+        "academic": [
+          { "name": "Creative Writing", "level": 96 },
+          { "name": "Research & Analysis", "level": 88 },
+          { "name": "Critical Thinking", "level": 85 }
+        ],
+        "technical": [
+          { "name": "Canva & Graphic Design", "level": 94 },
+          { "name": "PowerPoint", "level": 88 },
+          { "name": "HTML Basics", "level": 70 },
+          { "name": "Photo Editing", "level": 82 }
+        ],
+        "soft": ["Empathy", "Creativity", "Collaboration", "Public Speaking", "Adaptability"]
+      },
+      "clubs": [
+        {
+          "name": "Literature Club",
+          "icon": "fa-book-open",
+          "duration": "3 Years",
+          "points": ["Published 2 short stories in school magazine", "Club secretary for 1 year", "Organized annual literary festival"]
+        },
+        {
+          "name": "Arts & Crafts Club",
+          "icon": "fa-palette",
+          "duration": "2 Years",
+          "points": ["Won state-level painting competition", "Designed school's annual day backdrop", "Conducted art workshops for juniors"]
+        },
+        {
+          "name": "Eco Warriors Club",
+          "icon": "fa-leaf",
+          "duration": "2 Years",
+          "points": ["Led school plantation drive (100+ trees)", "Organized zero-waste event", "Published environmental newsletter"]
+        }
+      ],
+      "achievements": [
+        { "competition": "National Creative Writing Contest", "result": "Silver Medal", "medal": "silver", "icon": "fa-medal", "year": "2026" },
+        { "competition": "State Painting Championship", "result": "Gold Medal", "medal": "gold", "icon": "fa-medal", "year": "2025" },
+        { "competition": "Young Environmentalist Award", "result": "Top 10 Finalist", "medal": "special", "icon": "fa-award", "year": "2025" },
+        { "competition": "International Essay Competition", "result": "Bronze Medal", "medal": "bronze", "icon": "fa-medal", "year": "2024" },
+        { "competition": "School Science Exhibition", "result": "Best Project Award", "medal": "participation", "icon": "fa-trophy", "year": "2024" }
+      ],
+      "projects": [
+        {
+          "title": "Urban Rooftop Garden",
+          "category": "Environmental Project",
+          "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80&fit=crop&auto=format",
+          "features": ["Grew 15+ vegetable varieties", "Reduced household food waste by 30%", "Featured in local newspaper"],
+          "description": "A sustainable rooftop garden project designed to promote urban farming and reduce food miles in metropolitan areas."
+        },
+        {
+          "title": "\"The Silent River\" — Short Novel",
+          "category": "Creative Writing",
+          "image": "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=600&q=80&fit=crop&auto=format",
+          "features": ["60-page illustrated novel", "Themes of conservation and friendship", "Published in school anthology"],
+          "description": "An illustrated short novel exploring the journey of a river spirit battling pollution, written to inspire environmental empathy."
+        },
+        {
+          "title": "Eco-Awareness Mural",
+          "category": "Visual Arts",
+          "image": "https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=600&q=80&fit=crop&auto=format",
+          "features": ["12-feet wall mural in school campus", "Used eco-friendly paints", "Theme: Harmony with Nature"],
+          "description": "A large-scale mural painted on the school's boundary wall to visually communicate the importance of environmental harmony."
+        }
+      ],
+      "certificates": [
+        { "title": "State Painting Gold Medal", "image": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=500&q=80&fit=crop&auto=format", "desc": "State Painting Championship 2025" },
+        { "title": "Creative Writing Silver", "image": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=500&q=80&fit=crop&auto=format", "desc": "National Creative Writing Contest 2026" },
+        { "title": "Eco-Warrior Certificate", "image": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=500&q=80&fit=crop&auto=format", "desc": "Young Environmentalist Award 2025" },
+        { "title": "Literary Festival Award", "image": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=500&q=80&fit=crop&auto=format", "desc": "School Annual Literary Festival 2025" }
+      ],
+      "blog": [
+        {
+          "date": "5 May 2026",
+          "title": "Why Every Student Should Start a Garden",
+          "excerpt": "Growing my first tomato plant taught me more about patience and science than any textbook could. A garden is a living laboratory that rewards curiosity and care..."
+        },
+        {
+          "date": "18 Apr 2026",
+          "title": "How Writing \"The Silent River\" Changed My Perspective",
+          "excerpt": "Writing a story about pollution forced me to research deeply. What started as a creative assignment became a personal mission to understand and act on environmental issues..."
+        },
+        {
+          "date": "2 Mar 2026",
+          "title": "Art as a Language of Change",
+          "excerpt": "When words aren't enough, art speaks. My eco-mural project showed me that visual art can communicate complex environmental messages to audiences of all ages..."
+        }
+      ],
+      "testimonials": [
+        {
+          "name": "Ms. Ananya Iyer",
+          "role": "English Teacher",
+          "text": "Priya's writing demonstrates a rare emotional intelligence for her age. Her stories have moved entire classrooms, and her dedication to environmental causes is truly inspiring."
+        },
+        {
+          "name": "Mr. Suresh Nair",
+          "role": "Parent",
+          "text": "GEMMA Clubs transformed Priya from a shy child into a confident young leader. Her passion for art and nature has grown into purposeful action. We couldn't be more proud."
+        },
+        {
+          "name": "Dr. Rekha Menon",
+          "role": "Arts Club Coordinator",
+          "text": "Priya brings creativity and heart to every project. Her mural is one of the most impactful artworks our school has ever displayed. She is a true artist with a message."
+        }
+      ],
+      "contact": {
+        "email": "priya.nair@example.com",
+        "address": "Mumbai, India",
+        "linkedin": "#",
+        "github": "#",
+        "twitter": "#",
+        "resume_url": "#"
+      },
+      "parent_details": {
+        "name": "Mrs. Kavitha Nair",
+        "phone": "+91 98123 45678",
+        "email": "kavitha.nair@example.com",
+        "relation": "Mother"
+      },
+      "principal_contact": {
+        "name": "Mr. Arun Sharma",
+        "designation": "Principal",
+        "school": "Delhi Public School, Mumbai",
+        "phone": "+91 22 4567 8901",
+        "email": "principal@dpsmumbai.edu"
+      },
+      "verification_docs": {
+        "letter": "submitted",
+        "pay_receipt": "pending",
+        "school_id": "submitted"
+      }
+    }
+  ]
+}

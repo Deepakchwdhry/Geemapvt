@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GEMMA Student Portfolio</title>
+    <meta name="description" content="Dynamic GEMMA Club Student Portfolio — showcasing achievements, projects, clubs, and academic excellence.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="light-mode">
+
+    <!-- Particle Canvas Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo" id="nav-logo">AS<span>.</span></a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#academics">Academics</a></li>
+                <li><a href="#clubs">Clubs</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Profile Switcher -->
+                <div class="profile-switcher" id="profile-switcher-wrapper">
+                    <button class="profile-switcher-btn" id="profile-switcher-btn" aria-label="Switch Student Profile">
+                        <i class="fa-solid fa-users"></i>
+                        <span id="switcher-label">Aarav Sharma</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="profile-dropdown" id="profile-dropdown"></div>
+                </div>
+
+                <!-- Dark Mode Toggle -->
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <!-- Hamburger -->
+                <div class="hamburger" id="hamburger">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ===================== HERO ===================== -->
+        <section id="home" class="hero">
+            <div class="hero-content" id="hero-content">
+                <!-- Dynamically rendered -->
+                <div class="hero-skeleton">
+                    <div class="skel-line skel-title"></div>
+                    <div class="skel-line skel-sub"></div>
+                    <div class="skel-line skel-p"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== ABOUT ===================== -->
+        <section id="about" class="about section-padding bg-alt">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>About <span class="highlight">Me</span></h2>
+                    <p class="section-subtitle">Getting to know the person behind the achievements</p>
+                </div>
+                <div id="about-content" class="about-grid reveal">
+                    <!-- Dynamically rendered -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== ACADEMICS ===================== -->
+        <section id="academics" class="academics section-padding">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Academic <span class="highlight">Excellence</span></h2>
+                    <p class="section-subtitle">Consistent performance across all subjects</p>
+                </div>
+                <div id="academics-content" class="academic-grid reveal">
+                    <!-- Dynamically rendered -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== CLUBS ===================== -->
+        <section id="clubs" class="clubs section-padding bg-alt">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>GEMMA <span class="highlight">Clubs</span></h2>
+                    <p class="section-subtitle">Active participation in co-curricular excellence</p>
+                </div>
+                <div id="clubs-content" class="clubs-grid reveal">
+                    <!-- Dynamically rendered -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== ACHIEVEMENTS ===================== -->
+        <section id="achievements" class="achievements section-padding">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Competition <span class="highlight">Achievements</span></h2>
+                    <p class="section-subtitle">A journey of milestones and recognition</p>
+                </div>
+                <div id="achievements-content" class="timeline-wrapper reveal">
+                    <!-- Dynamically rendered -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== PROJECTS ===================== -->
+        <section id="projects" class="projects section-padding bg-alt">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Project <span class="highlight">Showcase</span></h2>
+                    <p class="section-subtitle">Ideas turned into real-world solutions</p>
+                </div>
+                <div id="projects-content" class="project-grid reveal">
+                    <!-- Dynamically rendered -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== CERTIFICATES GALLERY ===================== -->
+        <section id="certificates" class="gallery section-padding">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Certificates <span class="highlight">&amp; Awards</span></h2>
+                    <p class="section-subtitle">Recognition earned through hard work and dedication</p>
+                </div>
+                <div id="gallery-content" class="gallery-grid reveal">
+                    <!-- Dynamically rendered -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== SKILLS ===================== -->
+        <section id="skills" class="skills-section section-padding bg-alt">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Skills <span class="highlight">&amp; Expertise</span></h2>
+                    <p class="section-subtitle">A versatile skill set built through passion and practice</p>
+                </div>
+                <div id="skills-content" class="skills-grid reveal">
+                    <!-- Dynamically rendered -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== BLOG ===================== -->
+        <section id="blog" class="blog-section section-padding">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Student <span class="highlight">Blog</span></h2>
+                    <p class="section-subtitle">Thoughts, experiences, and learnings shared openly</p>
+                </div>
+                <div id="blog-content" class="blog-grid reveal">
+                    <!-- Dynamically rendered -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== TESTIMONIALS ===================== -->
+        <section id="testimonials" class="testimonials section-padding bg-alt">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>What <span class="highlight">They Say</span></h2>
+                    <p class="section-subtitle">Words of encouragement from those who know best</p>
+                </div>
+                <div id="testimonials-content" class="testimonials-wrapper reveal">
+                    <!-- Dynamically rendered -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== CONTACT ===================== -->
+        <section id="contact" class="contact section-padding">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Get in <span class="highlight">Touch</span></h2>
+                    <p class="section-subtitle">Open for collaborations, discussions, and club activities</p>
+                </div>
+                <div id="contact-content" class="contact-wrapper reveal">
+                    <!-- Dynamically rendered -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer id="site-footer">
+        <div class="footer-inner">
+            <div class="footer-logo" id="footer-logo">AS<span>.</span></div>
+            <p id="footer-text">© 2026 GEMMA Club Student Portfolio. All rights reserved.</p>
+            <div class="footer-socials" id="footer-socials"></div>
+        </div>
+    </footer>
+
+    <!-- ===================== LIGHTBOX ===================== -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-inner">
+            <button class="lightbox-close" id="lightbox-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+            <img class="lightbox-img" id="lightbox-img" src="" alt="">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <!-- ===================== VIDEO MODAL ===================== -->
+    <div id="video-modal" class="video-modal">
+        <div class="video-modal-inner">
+            <button class="video-modal-close" id="video-modal-close" aria-label="Close Video"><i class="fa-solid fa-xmark"></i></button>
+            <div class="video-placeholder">
+                <i class="fa-brands fa-youtube"></i>
+                <p>Video introduction coming soon!</p>
+                <span>Check back later for a personal introduction video.</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== SCRIPTS ===================== -->
+    <script src="script.js"></script>
+</body>
+</html>
